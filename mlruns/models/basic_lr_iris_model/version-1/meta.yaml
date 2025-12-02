@@ -1,0 +1,15 @@
+creation_timestamp: 1763109940644
+current_stage: None
+deployment_job_state: null
+description: null
+last_updated_timestamp: 1763109940644
+model_id: m-909bf3cd9828432bab1cefff0cd92238
+name: basic_lr_iris_model
+run_id: 2054ee46e7eb4ba88386dac021c7c541
+run_link: null
+source: models:/m-909bf3cd9828432bab1cefff0cd92238
+status: READY
+status_message: null
+storage_location: file:///Users/camelliacheng/projects/assignment11_mlflow/mlruns/394138243112601653/models/m-909bf3cd9828432bab1cefff0cd92238/artifacts
+user_id: null
+version: 1

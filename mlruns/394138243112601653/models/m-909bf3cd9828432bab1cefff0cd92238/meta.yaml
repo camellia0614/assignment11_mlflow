@@ -1,0 +1,10 @@
+artifact_location: file:///Users/camelliacheng/projects/assignment11_mlflow/mlruns/394138243112601653/models/m-909bf3cd9828432bab1cefff0cd92238/artifacts
+creation_timestamp: 1763109937723
+experiment_id: '394138243112601653'
+last_updated_timestamp: 1763109940614
+model_id: m-909bf3cd9828432bab1cefff0cd92238
+model_type: null
+name: iris_model
+source_run_id: 2054ee46e7eb4ba88386dac021c7c541
+status: 2
+status_message: null

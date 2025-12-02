@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/camelliacheng/projects/assignment11_mlflow/mlruns/394138243112601653/2054ee46e7eb4ba88386dac021c7c541/artifacts
+end_time: 1763109940674
+entry_point_name: ''
+experiment_id: '394138243112601653'
+lifecycle_stage: active
+run_id: 2054ee46e7eb4ba88386dac021c7c541
+run_name: amusing-snail-777
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763109937679
+status: 3
+tags: []
+user_id: camelliacheng

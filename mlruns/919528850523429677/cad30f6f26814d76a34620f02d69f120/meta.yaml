@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/919528850523429677/cad30f6f26814d76a34620f02d69f120/artifacts
+end_time: 1763108997087
+entry_point_name: ''
+experiment_id: '919528850523429677'
+lifecycle_stage: active
+run_id: cad30f6f26814d76a34620f02d69f120
+run_name: legendary-shrike-979
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763108997043
+status: 3
+tags: []
+user_id: camelliacheng
